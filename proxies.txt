@@ -1,0 +1,29 @@
+# --- Tier 1 Proxies (Highest Value) ---
+
+# --- North America ---
+http://23235143-zone-custom-region-US:ur7tRRac@na.proxys5.net:6200
+http://23235143-zone-custom-region-CA:ur7tRRac@na.proxys5.net:6200
+
+# --- Europe ---
+http://23235143-zone-custom-region-GB:ur7tRRac@eu.proxys5.net:6200
+http://23235143-zone-custom-region-DE:ur7tRRac@eu.proxys5.net:6200
+http://23235143-zone-custom-region-FR:ur7tRRac@eu.proxys5.net:6200
+http://23235143-zone-custom-region-NL:ur7tRRac@eu.proxys5.net:6200
+http://23235143-zone-custom-region-NO:ur7tRRac@eu.proxys5.net:6200
+
+# --- Oceania ---
+http://23235143-zone-custom-region-AU:ur7tRRac@as.proxys5.net:6200
+
+
+# --- Tier 2 Proxies (Very Good Value) ---
+http://23235143-zone-custom-region-CH:ur7tRRac@eu.proxys5.net:6200
+http://23235143-zone-custom-region-SE:ur7tRRac@eu.proxys5.net:6200
+http://23235143-zone-custom-region-DK:ur7tRRac@eu.proxys5.net:6200
+http://23235143-zone-custom-region-NZ:ur7tRRac@as.proxys5.net:6200
+
+
+# --- Tier 3 Proxies (Good Value) ---
+http://23235143-zone-custom-region-SG:ur7tRRac@as.proxys5.net:6200
+http://23235143-zone-custom-region-AE:ur7tRRac@as.proxys5.net:6200
+http://23235143-zone-custom-region-JP:ur7tRRac@as.proxys5.net:6200
+
